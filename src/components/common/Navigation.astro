@@ -1,6 +1,11 @@
 ---
-import { navigation } from '../../data/config';
+import type { NavigationItem } from '../../content/index';
 
+interface Props {
+  navigation: NavigationItem[];
+}
+
+const { navigation } = Astro.props;
 const currentPath = Astro.url.pathname;
 ---
 
@@ -10,7 +15,7 @@ const currentPath = Astro.url.pathname;
       <a
         href={item.href}
         class={`text-sm font-medium transition-colors duration-200 hover:text-primary-600 ${
-          currentPath === item.href
+          currentPath === item.href || currentPath === item.href + '/'
             ? 'text-primary-600 border-b-2 border-primary-600'
             : 'text-secondary-700'
         }`}
@@ -21,7 +26,7 @@ const currentPath = Astro.url.pathname;
   }
 </nav>
 
-<!-- Mobile Navigation Toggle (you can enhance this with JavaScript) -->
+<!-- Mobile Navigation Toggle -->
 <button
   type="button"
   class="md:hidden text-secondary-700 hover:text-primary-600 focus:outline-none"

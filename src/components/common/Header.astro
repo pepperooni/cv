@@ -1,19 +1,30 @@
 ---
 import Navigation from './Navigation.astro';
-import { siteConfig } from '../../data/config';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import type { Locale, LocaleConfig } from '../../content/index';
+
+interface Props {
+  locale: Locale;
+  localeConfig: LocaleConfig;
+}
+
+const { locale, localeConfig } = Astro.props;
 ---
 
 <header class="sticky top-0 z-50 bg-white border-b border-secondary-200 shadow-sm">
   <div class="section-container py-4">
     <div class="flex items-center justify-between">
       <a
-        href="/"
+        href={`/${locale}`}
         class="text-xl font-bold text-secondary-900 hover:text-primary-600 transition-colors"
       >
-        {siteConfig.author}
+        {localeConfig.site.author}
       </a>
-      <div class="hidden md:block">
-        <Navigation />
+      <div class="flex items-center gap-6">
+        <div class="hidden md:block">
+          <Navigation navigation={localeConfig.navigation} />
+        </div>
+        <LanguageSwitcher locale={locale} />
       </div>
     </div>
   </div>

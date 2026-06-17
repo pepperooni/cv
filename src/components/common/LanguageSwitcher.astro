@@ -1,0 +1,36 @@
+---
+import type { Locale } from '../../content/index';
+import { locales } from '../../content/index';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const currentPath = Astro.url.pathname;
+
+const links = locales
+  .filter((l) => l !== locale)
+  .map((l) => {
+    const newPath = currentPath.replace(`/${locale}`, `/${l}`);
+    return { locale: l, href: newPath, label: l.toUpperCase() };
+  });
+---
+
+<nav aria-label="Language switcher" class="flex items-center gap-2">
+  <span class="text-sm font-medium text-primary-600">{locale.toUpperCase()}</span>
+  {
+    links.map((link) => (
+      <>
+        <span class="text-secondary-300">|</span>
+        <a
+          href={link.href}
+          class="text-sm font-medium text-secondary-500 hover:text-primary-600 transition-colors"
+          hreflang={link.locale}
+        >
+          {link.label}
+        </a>
+      </>
+    ))
+  }
+</nav>

@@ -1,4 +1,5 @@
 import { siteConfig } from '../data/config';
+import type { LocaleConfig } from '../content/index';
 
 export interface SEOProps {
   title?: string;
@@ -9,12 +10,18 @@ export interface SEOProps {
   twitterCard?: 'summary' | 'summary_large_image' | 'app' | 'player';
   noindex?: boolean;
   nofollow?: boolean;
+  localeConfig?: LocaleConfig;
 }
 
 export function generateSEOTags(props: SEOProps) {
+  const config = props.localeConfig;
+  const defaultTitle = config?.site.title ?? '';
+  const defaultDescription = config?.site.description ?? '';
+  const defaultAuthor = config?.site.author ?? '';
+
   const {
-    title = siteConfig.title,
-    description = siteConfig.description,
+    title = defaultTitle,
+    description = defaultDescription,
     canonical,
     ogImage = siteConfig.ogImage,
     ogType = 'website',
@@ -23,7 +30,7 @@ export function generateSEOTags(props: SEOProps) {
     nofollow = false,
   } = props;
 
-  const fullTitle = title === siteConfig.title ? title : `${title} | ${siteConfig.author}`;
+  const fullTitle = title === defaultTitle ? title : `${title} | ${defaultAuthor}`;
 
   return {
     title: fullTitle,
@@ -33,7 +40,7 @@ export function generateSEOTags(props: SEOProps) {
     ogDescription: description,
     ogImage,
     ogType,
-    ogLocale: siteConfig.locale,
+    ogLocale: config?.site.locale ?? 'en',
     twitterCard,
     twitterTitle: fullTitle,
     twitterDescription: description,

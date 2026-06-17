@@ -15,4 +15,11 @@ export default defineConfig({
   image: {
     domains: [],
   },
+  i18n: {
+    defaultLocale: 'fr',
+    locales: ['fr', 'en'],
+    routing: {
+      prefixDefaultLocale: true,
+    },
+  },
 });

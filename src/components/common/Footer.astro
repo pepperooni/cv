@@ -1,6 +1,13 @@
 ---
-import { socialLinks, siteConfig } from '../../data/config';
+import type { Locale, LocaleConfig } from '../../content/index';
 
+interface Props {
+  locale: Locale;
+  localeConfig: LocaleConfig;
+}
+
+const { localeConfig } = Astro.props;
+const { socialLinks } = localeConfig;
 const currentYear = new Date().getFullYear();
 ---
 
@@ -9,8 +16,8 @@ const currentYear = new Date().getFullYear();
     <div class="flex flex-col md:flex-row items-center justify-between">
       <div class="mb-6 md:mb-0">
         <p class="text-secondary-300">
-          © {currentYear}
-          {siteConfig.author}. All rights reserved.
+          &copy; {currentYear}
+          {localeConfig.site.author}. {localeConfig.ui.allRightsReserved}
         </p>
       </div>
       <div class="flex space-x-6">

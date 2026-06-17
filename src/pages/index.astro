@@ -1,34 +1,5 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import Hero from '../components/sections/Hero.astro';
-import About from '../components/sections/About.astro';
-import ExperienceSection from '../components/sections/ExperienceSection.astro';
-import ProjectsSection from '../components/sections/ProjectsSection.astro';
-import Button from '../components/ui/Button.astro';
-import { cvData } from '../data/cv';
+import { defaultLocale } from '../content/index';
 
-// Show only first 2 experiences and 3 projects on landing page
-const highlightedExperiences = cvData.experience.slice(0, 2);
-const highlightedProjects = cvData.projects.slice(0, 3);
+return Astro.redirect(`/${defaultLocale}/`);
 ---
-
-<BaseLayout>
-  <Hero contact={cvData.contact} />
-  <About summary={cvData.summary} />
-  <ExperienceSection experiences={highlightedExperiences} />
-  <ProjectsSection projects={highlightedProjects} />
-
-  <!-- Call to Action -->
-  <section class="bg-primary-600 text-white py-16">
-    <div class="section-container text-center">
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">Want to Learn More?</h2>
-      <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-        View my complete curriculum vitae with detailed experience, education, skills, and all
-        projects.
-      </p>
-      <Button href="/cv" variant="primary" class="bg-white text-primary-600 hover:bg-primary-50">
-        View Full CV
-      </Button>
-    </div>
-  </section>
-</BaseLayout>

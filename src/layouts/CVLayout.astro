@@ -1,19 +1,30 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import type { Locale, LocaleConfig } from '../content/index';
+import type { CVData } from '../data/types';
 
 interface Props {
   title?: string;
   description?: string;
+  locale: Locale;
+  localeConfig: LocaleConfig;
+  cvData?: CVData;
 }
 
-const { title, description } = Astro.props;
+const { title, description, locale, localeConfig, cvData } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout
+  title={title}
+  description={description}
+  locale={locale}
+  localeConfig={localeConfig}
+  cvData={cvData}
+>
   <div class="no-print bg-secondary-50 py-4 border-b border-secondary-200">
     <div class="section-container">
       <div class="flex items-center justify-between">
-        <p class="text-sm text-secondary-600">Download this CV as a PDF for offline viewing</p>
+        <p class="text-sm text-secondary-600">{localeConfig.ui.downloadPdfDescription}</p>
         <button
           type="button"
           onclick="window.print()"
@@ -33,7 +44,7 @@ const { title, description } = Astro.props;
               d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
             ></path>
           </svg>
-          Download PDF
+          {localeConfig.ui.downloadPdf}
         </button>
       </div>
     </div>
