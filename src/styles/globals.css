@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-white text-secondary-900 antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-semibold text-secondary-900;
+  }
+
+  h1 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl lg:text-4xl;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl;
+  }
+
+  h4 {
+    @apply text-lg md:text-xl;
+  }
+}
+
+/* Print styles for PDF export */
+@media print {
+  @page {
+    margin: 0.5in;
+    size: letter;
+  }
+
+  body {
+    @apply bg-white text-black;
+  }
+
+  /* Hide navigation, buttons, and interactive elements */
+  nav,
+  button,
+  .no-print,
+  [data-print='hide'] {
+    @apply hidden;
+  }
+
+  /* Remove hover effects and transitions */
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  /* Optimize spacing for print */
+  section {
+    page-break-inside: avoid;
+    @apply mb-6;
+  }
+
+  /* Ensure links are visible with URLs */
+  a[href]:after {
+    content: ' (' attr(href) ')';
+    font-size: 0.8em;
+    @apply text-secondary-600;
+  }
+
+  /* Keep internal anchor links clean */
+  a[href^='#']:after,
+  a[href^='/']:after {
+    content: '';
+  }
+
+  /* Adjust colors for print */
+  .bg-primary-50,
+  .bg-secondary-50 {
+    @apply bg-transparent;
+  }
+
+  /* Ensure text is readable */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-black;
+    page-break-after: avoid;
+  }
+
+  /* Prevent awkward page breaks */
+  img,
+  blockquote,
+  pre,
+  table {
+    page-break-inside: avoid;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary-200 text-secondary-900 hover:bg-secondary-300 focus:ring-secondary-500;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary-600 text-primary-600 hover:bg-primary-50 focus:ring-primary-500;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20;
+  }
+
+  .card {
+    @apply bg-white border border-secondary-200 rounded-lg p-6 transition-shadow duration-200 hover:shadow-lg;
+  }
+}

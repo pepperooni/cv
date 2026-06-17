@@ -1,0 +1,16 @@
+---
+interface Props {
+  class?: string;
+  hover?: boolean;
+}
+
+const { class: className = '', hover = false } = Astro.props;
+
+const baseClasses = 'bg-white border border-secondary-200 rounded-lg p-6';
+const hoverClasses = hover ? 'transition-shadow duration-200 hover:shadow-lg' : '';
+const classes = `${baseClasses} ${hoverClasses} ${className}`;
+---
+
+<div class={classes}>
+  <slot />
+</div>

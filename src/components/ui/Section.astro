@@ -1,0 +1,20 @@
+---
+interface Props {
+  id?: string;
+  class?: string;
+  background?: 'white' | 'gray';
+}
+
+const { id, class: className = '', background = 'white' } = Astro.props;
+
+const bgClasses = {
+  white: 'bg-white',
+  gray: 'bg-secondary-50',
+};
+
+const classes = `section-container ${bgClasses[background]} ${className}`;
+---
+
+<section id={id} class={classes}>
+  <slot />
+</section>

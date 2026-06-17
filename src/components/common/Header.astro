@@ -1,0 +1,20 @@
+---
+import Navigation from './Navigation.astro';
+import { siteConfig } from '../../data/config';
+---
+
+<header class="sticky top-0 z-50 bg-white border-b border-secondary-200 shadow-sm">
+  <div class="section-container py-4">
+    <div class="flex items-center justify-between">
+      <a
+        href="/"
+        class="text-xl font-bold text-secondary-900 hover:text-primary-600 transition-colors"
+      >
+        {siteConfig.author}
+      </a>
+      <div class="hidden md:block">
+        <Navigation />
+      </div>
+    </div>
+  </div>
+</header>

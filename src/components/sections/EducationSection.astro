@@ -1,0 +1,49 @@
+---
+import Section from '../ui/Section.astro';
+import TimelineItem from '../ui/TimelineItem.astro';
+import type { Education } from '../../data/types';
+
+interface Props {
+  education: Education[];
+}
+
+const { education } = Astro.props;
+
+function formatDate(date: Date | null): string {
+  if (!date) return 'Present';
+  return date.toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
+}
+
+function getDateRange(startDate: Date, endDate: Date | null): string {
+  return `${formatDate(startDate)} - ${formatDate(endDate)}`;
+}
+---
+
+<Section id="education">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-secondary-900 mb-12">Education</h2>
+    <div class="space-y-8">
+      {
+        education.map((edu, index) => (
+          <TimelineItem
+            title={edu.degree}
+            subtitle={edu.institution}
+            date={getDateRange(edu.startDate, edu.endDate)}
+            location={edu.location}
+            isLast={index === education.length - 1}
+          >
+            {edu.description && <p class="mb-4">{edu.description}</p>}
+            {edu.gpa && <p class="text-secondary-800 font-medium mb-2">GPA: {edu.gpa}</p>}
+            {edu.honors && edu.honors.length > 0 && (
+              <ul class="list-disc list-inside space-y-1">
+                {edu.honors.map((honor) => (
+                  <li>{honor}</li>
+                ))}
+              </ul>
+            )}
+          </TimelineItem>
+        ))
+      }
+    </div>
+  </div>
+</Section>

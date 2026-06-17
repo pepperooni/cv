@@ -1,0 +1,80 @@
+---
+import Button from '../ui/Button.astro';
+import type { ContactInfo } from '../../data/types';
+
+interface Props {
+  contact: ContactInfo;
+}
+
+const { contact } = Astro.props;
+---
+
+<section
+  class="relative bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 text-white py-20 md:py-32"
+>
+  <div class="section-container">
+    <div class="max-w-4xl">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+        {contact.name}
+      </h1>
+      <p class="text-xl md:text-2xl lg:text-3xl text-primary-100 mb-8">
+        {contact.title}
+      </p>
+      <p class="text-lg text-primary-100 mb-8 flex items-center gap-4 flex-wrap">
+        <span class="flex items-center gap-2">
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+            ></path>
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+          </svg>
+          {contact.location}
+        </span>
+        <span class="flex items-center gap-2">
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+            ></path>
+          </svg>
+          <a href={`mailto:${contact.email}`} class="hover:underline">
+            {contact.email}
+          </a>
+        </span>
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <Button href="/cv" variant="primary" class="bg-white text-primary-600 hover:bg-primary-50">
+          View Full CV
+        </Button>
+        <Button
+          href={`mailto:${contact.email}`}
+          variant="outline"
+          class="border-white text-white hover:bg-white/10"
+        >
+          Get in Touch
+        </Button>
+      </div>
+    </div>
+  </div>
+</section>

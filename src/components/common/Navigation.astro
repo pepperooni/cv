@@ -1,0 +1,37 @@
+---
+import { navigation } from '../../data/config';
+
+const currentPath = Astro.url.pathname;
+---
+
+<nav class="flex items-center space-x-8">
+  {
+    navigation.map((item) => (
+      <a
+        href={item.href}
+        class={`text-sm font-medium transition-colors duration-200 hover:text-primary-600 ${
+          currentPath === item.href
+            ? 'text-primary-600 border-b-2 border-primary-600'
+            : 'text-secondary-700'
+        }`}
+      >
+        {item.name}
+      </a>
+    ))
+  }
+</nav>
+
+<!-- Mobile Navigation Toggle (you can enhance this with JavaScript) -->
+<button
+  type="button"
+  class="md:hidden text-secondary-700 hover:text-primary-600 focus:outline-none"
+  aria-label="Toggle navigation"
+>
+  <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M4 6h16M4 12h16M4 18h16"></path>
+  </svg>
+</button>
