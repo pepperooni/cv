@@ -8,7 +8,7 @@ const experience: Experience[] = [
     startDate: new Date('2024-04-01'),
     endDate: null,
     description:
-      'Led the technical architecture of the "Vente-en-mobilité" ITS platform, deployed across ~2,000 devices during the Rugby World Cup 2023 and Paris 2024 Olympic Games to absorb peak demand and reduce pressure on physical ticket counters. Hybrid cloud architecture (AWS + on-premise), PoC engineering, and strategic planning in a product-oriented Agile environment.',
+      'Led the technical architecture of the "Vente-en-mobilité" ITS platform, launched during the Paris 2024 Olympic Games and rolled out across a fleet of 2,000 devices. Hybrid cloud architecture (AWS + on-premise), PoC engineering, and strategic planning in a product-oriented Agile environment.',
     technologies: [
       'Java Quarkus',
       'GraphQL Federation',
