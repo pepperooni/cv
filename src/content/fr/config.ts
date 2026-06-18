@@ -13,10 +13,9 @@ const config: LocaleConfig = {
     { name: 'CV', href: '/fr/cv' },
   ],
   socialLinks: [
-    { name: 'LinkedIn', url: 'https://linkedin.com/in/yourprofile', icon: 'linkedin' },
-    { name: 'GitHub', url: 'https://github.com/yourusername', icon: 'github' },
-    { name: 'Twitter', url: 'https://twitter.com/yourhandle', icon: 'twitter' },
-    { name: 'Email', url: 'mailto:your.email@example.com', icon: 'email' },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/axel-roche', icon: 'linkedin' },
+    { name: 'GitHub', url: 'https://github.com/pepperooni', icon: 'github' },
+    { name: 'Email', url: 'mailto:axel.roche.pro@gmail.com', icon: 'email' },
   ],
   ui: {
     viewFullCv: 'Voir le CV complet',

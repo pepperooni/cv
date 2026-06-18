@@ -3,13 +3,11 @@ import type { ContactInfo } from '../../data/types';
 const contact: ContactInfo = {
   name: 'Axel Roche',
   title: 'Solution Architect & Technical Lead, Intelligent Transport Systems (ITS)',
-  email: 'your.email@example.com', // TODO: Update with your email
-  phone: '+33 X XX XX XX XX', // TODO: Update with your phone
+  email: 'axel.roche.pro@gmail.com',
+  phone: '+33 6 76 91 57 37',
   location: 'Paris area',
-  website: 'https://yourwebsite.com', // TODO: Update with your website
-  linkedin: 'https://linkedin.com/in/yourprofile', // TODO: Update with your LinkedIn
-  github: 'https://github.com/yourusername', // TODO: Update with your GitHub
-  twitter: 'https://twitter.com/yourhandle', // TODO: Update with your Twitter
+  linkedin: 'https://www.linkedin.com/in/axel-roche',
+  github: 'https://github.com/pepperooni',
 };
 
 export default contact;
