@@ -34,6 +34,17 @@ const projects: Project[] = [
       'Déploiement opérationnel sur 3 continents — adaptation aux contraintes locales de chaque réseau',
     ],
   },
+  {
+    name: 'Application SaaS — Gestion de plans d\'entraînement (Projet personnel)',
+    description:
+      'Développement d\'une application SaaS multi-tenant de gestion de plans d\'entraînement pour clubs d\'athlétisme, avec partage en temps réel entre Coaches et Athlètes.',
+    technologies: ['TypeScript', 'React', 'Architecture multi-tenant', 'Serverless'],
+    highlights: [
+      'Architecture multi-tenant avec gestion fine des permissions Coaches / Athlètes',
+      'Interface de planification et de suivi de la charge d\'entraînement',
+      'Backend serverless — déploiement cloud natif',
+    ],
+  },
 ];
 
 export default projects;
