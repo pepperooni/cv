@@ -8,7 +8,7 @@ const experience: Experience[] = [
     startDate: new Date('2024-04-01'),
     endDate: null,
     description:
-      'Pilotage de l\'architecture technique de la plateforme ITS "Vente-en-mobilité" RATP, déployée sur une flotte de ~2 000 équipements lors de la Coupe du Monde de Rugby 2023 et des Jeux Olympiques de Paris 2024 pour fluidifier la vente de titres de transport en conditions d\'affluence exceptionnelle. Architecture cloud hybride (AWS + on-premise), conception de PoC et planification stratégique en mode Agile orienté produit.',
+      'Pilotage de l\'architecture technique de la plateforme ITS "Vente-en-mobilité" RATP, lancée lors des Jeux Olympiques de Paris 2024 et généralisée sur un parc de 2 000 équipements. Architecture cloud hybride (AWS + on-premise), conception de PoC et planification stratégique en mode Agile orienté produit.',
     technologies: [
       'Java Quarkus',
       'GraphQL Federation',
@@ -26,7 +26,6 @@ const experience: Experience[] = [
       "Observabilité : déploiement d'une solution OpenTelemetry (stack LGTM) pour le monitoring temps réel et le tracing distribué de la flotte de ~2 000 équipements terrain, réduisant le MTTR lors des incidents en production.",
       "Stratégie produit & gouvernance : co-construction de la roadmap d'évolution de la plateforme avec les Product Managers et les directeurs de BU (membres du Comex) — rôle de référent technique dans les arbitrages stratégiques et les décisions d'investissement.",
       "Gouvernance architecture : production des ADR et animation des décisions d'architecture en comité produit ; garant de la cohérence technique sur l'ensemble de la plateforme.",
-      "IA générative & gouvernance : accompagnement des équipes de développement dans l'adoption de l'IA générative (pair programming, revue de code assistée, génération de tests). Élaboration d'une gouvernance d'usage et conception d'un framework de développement multi-agents (context engineering, AI harness) pour standardiser et sécuriser les pratiques IA au sein de l'organisation.",
     ],
   },
   {
@@ -36,7 +35,7 @@ const experience: Experience[] = [
     startDate: new Date('2020-05-01'),
     endDate: new Date('2024-03-31'),
     description:
-      "Développement des composants logiciels embarqués pour les systèmes de billettique de 3 réseaux de transport urbain international (Dakar, Guayaquil, Mexico City). Référent technique de l'équipe pour la billettique carte à puce, couvrant les terminaux de vente, validation et contrôle sur plateformes Android, Linux et Windows.",
+      "Développement des composants logiciels embarqués pour les systèmes de billettique de 3 réseaux de transport urbain international (Dakar, Guayaquil, Mexico City). Référent technique de l'équipe équipement embarqué, couvrant les terminaux de vente, validation et contrôle sur plateformes Android, Linux et Windows.",
     technologies: [
       'C/C++',
       'Rust',
