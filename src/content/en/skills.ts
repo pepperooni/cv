@@ -2,44 +2,40 @@ import type { SkillCategory } from '../../data/types';
 
 const skills: SkillCategory[] = [
   {
-    category: 'Languages',
-    skills: ['Rust', 'C/C++', 'Java', 'Kotlin', 'Python', 'SQL'],
-  },
-  {
-    category: 'Backend & APIs',
-    skills: ['Java Quarkus', 'GraphQL Federation', 'RESTful APIs', 'Microservices', 'AIDL'],
-  },
-  {
-    category: 'Embedded Systems',
-    skills: ['Android', 'Linux', 'Windows', 'Kotlin Multiplatform', 'SQLite', 'Embedded Software'],
-  },
-  {
-    category: 'Data & Analytics',
-    skills: ['PostgreSQL', 'Apache Parquet', 'DuckDB', 'Data Mesh', 'Workflow Orchestration'],
-  },
-  {
-    category: 'Cloud & DevOps',
-    skills: ['AWS', 'Hybrid Cloud', 'OpenTelemetry', 'LGTM Stack', 'Distributed Tracing', 'CI/CD'],
-  },
-  {
-    category: 'Architecture & Practices',
+    category: 'Architecture & Design',
     skills: [
       'Domain-Driven Design',
       'Clean Architecture',
-      'API-First Design',
-      'Agile/Scrum',
-      'Product-Oriented Development',
+      'API-First / GraphQL Federation',
+      'Hybrid Cloud Architecture',
+      'Microservices',
       'ADR',
+      'PoC Engineering',
     ],
   },
   {
-    category: 'Intelligent Transport Systems',
+    category: 'Cloud & Observability',
+    skills: ['AWS', 'OpenTelemetry', 'LGTM Stack', 'Distributed Tracing', 'CI/CD'],
+  },
+  {
+    category: 'Data & Analytics',
+    skills: ['Data Mesh', 'Apache Parquet', 'DuckDB', 'PostgreSQL', 'Workflow Orchestration'],
+  },
+  {
+    category: 'Development',
+    skills: ['Java / Quarkus', 'Rust', 'C/C++', 'Python', 'Kotlin', 'SQL'],
+  },
+  {
+    category: 'Methods & Delivery',
+    skills: ['Agile / Scrum', 'Product-Oriented Development', 'DevOps', 'MVP/POC Management'],
+  },
+  {
+    category: 'Transport & ITS Domain',
     skills: [
-      'Calypso Technology',
-      'Intercode Standard',
-      'Mifare',
       'Ticketing Systems',
-      'Barcode Solutions',
+      'Calypso / Intercode Technology',
+      'Mifare',
+      'Embedded Android / Linux',
     ],
   },
 ];

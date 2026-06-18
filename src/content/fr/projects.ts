@@ -2,9 +2,9 @@ import type { Project } from '../../data/types';
 
 const projects: Project[] = [
   {
-    name: 'Plateforme ITS Vente-en-mobilite',
+    name: 'Plateforme ITS Vente-en-mobilité — JO Paris 2024',
     description:
-      'Plateforme ITS centrale de RATP Smart Systems, deployee pour la Coupe du Monde de Rugby et les Jeux Olympiques de Paris. Architecture cloud hybride compatible avec AWS et les deploiements on-premise.',
+      'Architecture de la plateforme de vente en mobilité RATP Smart Systems, déployée sur ~2 000 équipements terrain lors des Jeux Olympiques de Paris 2024 et de la Coupe du Monde de Rugby. Objectif : absorber les pics d\'affluence et réduire la pression sur les guichets physiques.',
     technologies: [
       'Java Quarkus',
       'GraphQL Federation',
@@ -13,34 +13,36 @@ const projects: Project[] = [
       'Python',
       'AWS',
       'OpenTelemetry',
+      'Apache Parquet',
+      'DuckDB',
     ],
     highlights: [
-      'Deployee pour des evenements sportifs internationaux majeurs',
-      'Architecture Data Mesh avec Apache Parquet et DuckDB',
-      'Stack LGTM pour le tracing distribue et le monitoring',
-      'Architecture propre avec des contrats API stricts (AIDL)',
+      'Architecture cloud hybride (AWS + on-premise) pour maximiser la résilience et la flexibilité de déploiement',
+      'Pipeline Data Mesh (Apache Parquet, DuckDB) pour le reporting analytique des transactions',
+      'Observabilité end-to-end : stack LGTM + OpenTelemetry sur la flotte complète',
+      'Contrats API stricts (AIDL) et Clean Architecture pour l\'évolutivité long terme',
     ],
   },
   {
-    name: 'Systemes billettiques internationaux',
+    name: 'Systèmes billettiques internationaux — Dakar, Guayaquil, Mexico City',
     description:
-      'Solutions de billettique embarquee deployees a Dakar, Guayaquil et Mexico. Systemes complets de vente, validation et controle utilisant la technologie carte a puce.',
+      'Développement des composants embarqués pour les systèmes de billettique de 3 réseaux de transport urbain sur 3 continents. Couverture complète vente, validation et contrôle en standards Calypso et Mifare.',
     technologies: ['C/C++', 'Rust', 'Kotlin', 'Java', 'Android', 'SQLite', 'GraphQL Federation'],
     highlights: [
-      'Implementation des standards billettiques Calypso et Mifare',
-      'Support multi-plateformes : Android, Linux, Windows',
-      'Solutions billettiques code-barres et carte a puce',
-      'Deploiement international sur 3 continents',
+      'Implémentation des standards billettiques Calypso et Mifare sur terminaux multi-plateformes (Android, Linux, Windows)',
+      'Architecture backoffice GraphQL Federation pour la cohérence des données terrain/central',
+      'Déploiement opérationnel sur 3 continents — adaptation aux contraintes locales de chaque réseau',
     ],
   },
   {
-    name: 'Outils de validation SoC',
+    name: 'Application SaaS — Gestion de plans d\'entraînement (Projet personnel)',
     description:
-      'Applications systeme et outils de debug pour la validation fonctionnelle de System-on-chip chez STMicroelectronics.',
-    technologies: ['C/C++', 'Systemes embarques', 'Outils de debug', 'Validation SoC'],
+      'Développement d\'une application SaaS multi-tenant de gestion de plans d\'entraînement pour clubs d\'athlétisme, avec partage en temps réel entre Coaches et Athlètes.',
+    technologies: ['TypeScript', 'React', 'Architecture multi-tenant', 'PostgreSQL managé'],
     highlights: [
-      'Developpes durant un apprentissage de 3 ans',
-      "Collaboration internationale avec l'equipe de validation indienne",
+      'Architecture multi-tenant avec gestion fine des permissions Coaches / Athlètes',
+      'Interface de planification et de suivi de la charge d\'entraînement',
+      'Backend serverless — déploiement cloud natif',
     ],
   },
 ];

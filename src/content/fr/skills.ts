@@ -2,44 +2,40 @@ import type { SkillCategory } from '../../data/types';
 
 const skills: SkillCategory[] = [
   {
-    category: 'Langages',
-    skills: ['Rust', 'C/C++', 'Java', 'Kotlin', 'Python', 'SQL'],
-  },
-  {
-    category: 'Backend & APIs',
-    skills: ['Java Quarkus', 'GraphQL Federation', 'APIs RESTful', 'Microservices', 'AIDL'],
-  },
-  {
-    category: 'Systemes embarques',
-    skills: ['Android', 'Linux', 'Windows', 'Kotlin Multiplatform', 'SQLite', 'Logiciel embarque'],
-  },
-  {
-    category: 'Donnees & Analytique',
-    skills: ['PostgreSQL', 'Apache Parquet', 'DuckDB', 'Data Mesh', 'Orchestration de workflows'],
-  },
-  {
-    category: 'Cloud & DevOps',
-    skills: ['AWS', 'Cloud hybride', 'OpenTelemetry', 'Stack LGTM', 'Tracing distribue', 'CI/CD'],
-  },
-  {
-    category: 'Architecture & Pratiques',
+    category: 'Architecture & Conception',
     skills: [
       'Domain-Driven Design',
       'Clean Architecture',
-      'Conception API-First',
-      'Agile/Scrum',
-      'Developpement oriente produit',
+      'API-First / GraphQL Federation',
+      'Architecture cloud hybride',
+      'Microservices',
       'ADR',
+      'PoC Engineering',
     ],
   },
   {
-    category: 'Systemes de Transport Intelligents',
+    category: 'Cloud & Observabilité',
+    skills: ['AWS', 'OpenTelemetry', 'Stack LGTM', 'Tracing distribué', 'CI/CD'],
+  },
+  {
+    category: 'Données & Analytique',
+    skills: ['Data Mesh', 'Apache Parquet', 'DuckDB', 'PostgreSQL', 'Orchestration de workflows'],
+  },
+  {
+    category: 'Développement',
+    skills: ['Java / Quarkus', 'Rust', 'C/C++', 'Python', 'Kotlin', 'SQL'],
+  },
+  {
+    category: 'Méthodes & Delivery',
+    skills: ['Agile / Scrum', 'Développement orienté produit', 'DevOps', 'Management de MVP/POC'],
+  },
+  {
+    category: 'Domaine Transport & ITS',
     skills: [
-      'Technologie Calypso',
-      'Standard Intercode',
+      'Systèmes billettiques',
+      'Technologie Calypso / Intercode',
       'Mifare',
-      'Systemes billettiques',
-      'Solutions code-barres',
+      'Embarqué Android / Linux',
     ],
   },
 ];
