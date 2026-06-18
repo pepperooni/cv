@@ -26,6 +26,7 @@ const experience: Experience[] = [
       'Observability: deployed OpenTelemetry (LGTM stack) for real-time monitoring and distributed tracing across the ~2,000-device fleet, reducing MTTR on production incidents.',
       'Product strategy: co-built the platform evolution roadmap with Product Managers and BU Directors (C-suite members) — technical reference in strategic arbitrations and investment decisions.',
       'Architecture governance: authored ADRs and facilitated architecture decisions in product committees; responsible for technical coherence across the full platform.',
+      'Generative AI & governance: coaching development teams on GenAI adoption in their engineering workflows (agentic development). Designed an organizational AI governance framework and a multi-agent development framework (context engineering, AI harness) to standardize and secure AI practices across the engineering organization.',
     ],
   },
   {

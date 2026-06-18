@@ -26,6 +26,7 @@ const experience: Experience[] = [
       "Observabilité : déploiement d'une solution OpenTelemetry (stack LGTM) pour le monitoring temps réel et le tracing distribué de la flotte de ~2 000 équipements terrain, réduisant le MTTR lors des incidents en production.",
       "Stratégie produit & gouvernance : co-construction de la roadmap d'évolution de la plateforme avec les Product Managers et les directeurs de BU (membres du Comex) — rôle de référent technique dans les arbitrages stratégiques et les décisions d'investissement.",
       "Gouvernance architecture : production des ADR et animation des décisions d'architecture en comité produit ; garant de la cohérence technique sur l'ensemble de la plateforme.",
+      "IA générative & gouvernance : accompagnement des équipes de développement dans l'adoption de l'IA générative (pair programming, revue de code assistée, génération de tests). Élaboration d'une gouvernance d'usage et conception d'un framework de développement multi-agents (context engineering, AI harness) pour standardiser et sécuriser les pratiques IA au sein de l'organisation.",
     ],
   },
   {
