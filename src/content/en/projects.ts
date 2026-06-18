@@ -38,7 +38,7 @@ const projects: Project[] = [
     name: 'SaaS App — Athletics Training Plan Manager (Personal Project)',
     description:
       'Building a multi-tenant SaaS application for athletics clubs to manage and share training plans between Coaches and Athletes in real time.',
-    technologies: ['TypeScript', 'React', 'Multi-tenant architecture', 'Serverless'],
+    technologies: ['TypeScript', 'React', 'Multi-tenant architecture', 'Managed PostgreSQL'],
     highlights: [
       'Multi-tenant architecture with fine-grained permissions for Coaches and Athletes',
       'Training load planning and tracking interface',
