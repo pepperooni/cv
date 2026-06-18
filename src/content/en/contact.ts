@@ -2,7 +2,7 @@ import type { ContactInfo } from '../../data/types';
 
 const contact: ContactInfo = {
   name: 'Axel Roche',
-  title: 'Solution Architect & Technical Lead, Intelligent Transport Systems (ITS)',
+  title: 'Solutions Architect | IT & Mobility Transformation Expert',
   email: 'axel.roche.pro@gmail.com',
   phone: '+33 6 76 91 57 37',
   location: 'Paris area',
