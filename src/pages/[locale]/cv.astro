@@ -4,6 +4,7 @@ import ExperienceSection from '../../components/sections/ExperienceSection.astro
 import EducationSection from '../../components/sections/EducationSection.astro';
 import SkillsSection from '../../components/sections/SkillsSection.astro';
 import ProjectsSection from '../../components/sections/ProjectsSection.astro';
+import PrintCV from '../../components/print/PrintCV.astro';
 import { getContent, getConfig, locales, isValidLocale } from '../../content/index';
 import type { Locale } from '../../content/index';
 
@@ -133,4 +134,5 @@ const [cvData, localeConfig] = await Promise.all([getContent(typedLocale), getCo
   <EducationSection education={cvData.education} localeConfig={localeConfig} />
   <SkillsSection skills={cvData.skills} title={localeConfig.ui.skills} />
   <ProjectsSection projects={cvData.projects} title={localeConfig.ui.featuredProjects} />
+  <PrintCV cvData={cvData} localeConfig={localeConfig} />
 </CVLayout>

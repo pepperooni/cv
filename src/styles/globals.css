@@ -41,12 +41,24 @@
 /* Print styles for PDF export */
 @media print {
   @page {
-    margin: 0.5in;
-    size: letter;
+    margin: 10mm 12mm;
+    size: A4;
+  }
+
+  @page cv {
+    margin: 0;
+    size: A4;
   }
 
   body {
     @apply bg-white text-black;
+  }
+
+  /* CV page: print only the dedicated one-page, ATS-friendly rendering */
+  body:has(.print-cv) > header,
+  body:has(.print-cv) > footer,
+  main:has(> .print-cv) > :not(.print-cv) {
+    display: none !important;
   }
 
   /* Hide navigation, buttons, and interactive elements */

@@ -1,0 +1,211 @@
+---
+/**
+ * Print-only rendering of the CV: a single-column, one-page A4 document built
+ * for applicant tracking systems (ATS). Plain text in reading order, standard
+ * section headings, no icons, photo, badges or multi-column layout, so the
+ * PDF text layer parses cleanly. Hidden on screen; the screen CV is hidden in
+ * print (see globals.css).
+ */
+import type { CVData } from '../../data/types';
+import type { LocaleConfig } from '../../content/index';
+import { formatDateRange } from '../../utils/date';
+
+interface Props {
+  cvData: CVData;
+  localeConfig: LocaleConfig;
+}
+
+const { cvData, localeConfig } = Astro.props;
+const { contact, summary, experience, education, skills, projects } = cvData;
+const { ui } = localeConfig;
+const locale = localeConfig.site.locale;
+
+const range = (start: Date, end: Date | null) => formatDateRange(start, end, locale, ui.present);
+// French typography puts a space before the colon, English does not.
+const sep = locale === 'fr' ? ' : ' : ': ';
+const stripScheme = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '');
+
+// "Label : text" (fr) or "Label: text" (en) -> bold label, plain text.
+function splitLabel(line: string): { label?: string; text: string } {
+  const match = line.match(/^([^:]{2,40}?)\s?:\s(.+)$/s);
+  return match ? { label: match[1], text: match[2] } : { text: line };
+}
+
+const contactLine = [
+  contact.location,
+  contact.phone,
+  contact.email,
+  contact.linkedin && stripScheme(contact.linkedin),
+  contact.github && stripScheme(contact.github),
+].filter(Boolean);
+---
+
+<article class="print-cv" lang={locale}>
+  <header class="pcv-header">
+    <h1>{contact.name}</h1>
+    <p class="pcv-title">{contact.title}</p>
+    <p class="pcv-contact">{contactLine.join(' | ')}</p>
+  </header>
+
+  <section>
+    <h2>{ui.professionalSummary}</h2>
+    <p>{summary}</p>
+  </section>
+
+  <section>
+    <h2>{ui.experience}</h2>
+    {
+      experience.map((exp) => (
+        <div class="pcv-entry">
+          <p class="pcv-entry-head">
+            <span>
+              {[
+                <strong>{exp.title}</strong>,
+                `, ${[exp.company, exp.location].filter(Boolean).join(', ')}`,
+              ]}
+            </span>
+            <span class="pcv-date">{range(exp.startDate, exp.endDate)}</span>
+          </p>
+          <p class="pcv-desc">{exp.description}</p>
+          {exp.highlights.length > 0 && (
+            <ul>
+              {exp.highlights.map((h) => {
+                const { label, text } = splitLabel(h);
+                return <li>{[label && <strong>{`${label}${sep}`}</strong>, text]}</li>;
+              })}
+            </ul>
+          )}
+        </div>
+      ))
+    }
+  </section>
+
+  <section>
+    <h2>{ui.education}</h2>
+    {
+      education.map((edu) => (
+        <div class="pcv-entry">
+          <p class="pcv-entry-head">
+            <span>{[<strong>{edu.institution}</strong>, `${sep}${edu.degree}`]}</span>
+            <span class="pcv-date">{range(edu.startDate, edu.endDate)}</span>
+          </p>
+          {edu.description && <p class="pcv-desc">{edu.description}</p>}
+        </div>
+      ))
+    }
+  </section>
+
+  <section>
+    <h2>{ui.skills}</h2>
+    {
+      skills.map((cat) => (
+        <p class="pcv-skill">
+          {[<strong>{`${cat.category}${sep}`}</strong>, cat.skills.join(', ')]}
+        </p>
+      ))
+    }
+  </section>
+
+  {
+    projects.length > 0 && (
+      <section>
+        <h2>{ui.featuredProjects}</h2>
+        {projects.map((p) => (
+          <p class="pcv-skill">
+            {[<strong>{p.name}</strong>, ` (${p.technologies.join(', ')})${sep}${p.description}`]}
+          </p>
+        ))}
+      </section>
+    )
+  }
+</article>
+
+<style>
+  .print-cv {
+    display: none;
+  }
+
+  @media print {
+    .print-cv {
+      display: block;
+      /* Zero-margin page (see @page cv in globals.css) leaves the browser no
+         room for its date/title/URL headers; margins live here instead. */
+      page: cv;
+      padding: 10mm 12mm;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.4pt;
+      line-height: 1.25;
+      color: #000;
+    }
+
+    .print-cv h1 {
+      font-size: 17pt;
+      line-height: 1.1;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .pcv-title {
+      font-size: 10.5pt;
+      font-weight: 600;
+      margin: 1pt 0 0;
+    }
+
+    .pcv-contact {
+      margin: 2pt 0 0;
+    }
+
+    .print-cv h2 {
+      font-size: 9.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 0.75pt solid #000;
+      padding-bottom: 1pt;
+      margin: 7pt 0 3pt;
+      break-after: avoid;
+    }
+
+    .print-cv p {
+      margin: 0;
+    }
+
+    .print-cv section {
+      margin: 0;
+      break-inside: auto;
+    }
+
+    .pcv-entry {
+      margin-bottom: 4pt;
+      break-inside: avoid;
+    }
+
+    .pcv-entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8pt;
+    }
+
+    .pcv-date {
+      white-space: nowrap;
+    }
+
+    .pcv-desc {
+      font-style: italic;
+    }
+
+    .print-cv ul {
+      list-style: disc;
+      margin: 1pt 0 0;
+      padding-left: 11pt;
+    }
+
+    .print-cv li {
+      margin: 0.5pt 0 0;
+    }
+
+    .pcv-skill {
+      margin-bottom: 1pt !important;
+    }
+  }
+</style>
