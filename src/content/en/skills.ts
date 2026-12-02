@@ -2,40 +2,55 @@ import type { SkillCategory } from '../../data/types';
 
 const skills: SkillCategory[] = [
   {
-    category: 'Architecture & Design',
+    category: 'Architecture & design',
     skills: [
-      'Domain-Driven Design',
+      'Domain-Driven Design (DDD)',
       'Clean Architecture',
-      'API-First / GraphQL Federation',
-      'Hybrid Cloud Architecture',
-      'Microservices',
-      'ADR',
-      'PoC Engineering',
+      'API Design & data contracts',
+      'Distributed architecture and microservices',
+      'Architecture Decision Records (ADR)',
+      'GraphQL Federation',
     ],
   },
   {
-    category: 'Cloud & Observability',
-    skills: ['AWS', 'OpenTelemetry', 'LGTM Stack', 'Distributed Tracing', 'CI/CD'],
-  },
-  {
-    category: 'Data & Analytics',
-    skills: ['Data Mesh', 'Apache Parquet', 'DuckDB', 'PostgreSQL', 'Workflow Orchestration'],
-  },
-  {
-    category: 'Development',
-    skills: ['Java / Quarkus', 'Rust', 'C/C++', 'Python', 'Kotlin', 'SQL'],
-  },
-  {
-    category: 'Methods & Delivery',
-    skills: ['Agile / Scrum', 'Product-Oriented Development', 'DevOps', 'MVP/POC Management'],
-  },
-  {
-    category: 'Transport & ITS Domain',
+    category: 'Software engineering',
     skills: [
-      'Ticketing Systems',
-      'Calypso / Intercode Technology',
-      'Mifare',
-      'Embedded Android / Linux',
+      'Automated testing',
+      'CI/CD & Continuous Delivery',
+      'DevOps',
+      'Observability',
+      'Living documentation',
+    ],
+  },
+  {
+    category: 'Platforms & data',
+    skills: [
+      'AWS & hybrid cloud',
+      'OpenTelemetry',
+      'PostgreSQL',
+      'Data Mesh & Data Lineage',
+      'Python, Parquet, DuckDB',
+    ],
+  },
+  {
+    category: 'AI & augmented development',
+    skills: [
+      'Agentic development',
+      'Context Engineering',
+      'Harness Engineering',
+      'RAG',
+      'Generative AI governance',
+    ],
+  },
+  {
+    category: 'Languages',
+    skills: ['French (native)', 'English (fluent)'],
+  },
+  {
+    category: 'Outside work',
+    skills: [
+      'French Athletics Federation (FFA) coach training',
+      'Club running and trail, 3:00 marathon',
     ],
   },
 ];
