@@ -2,45 +2,53 @@ import type { SkillCategory } from '../../data/types';
 
 const skills: SkillCategory[] = [
   {
-    category: 'Langages',
-    skills: ['Rust', 'C/C++', 'Java', 'Kotlin', 'Python', 'SQL'],
-  },
-  {
-    category: 'Backend & APIs',
-    skills: ['Java Quarkus', 'GraphQL Federation', 'APIs RESTful', 'Microservices', 'AIDL'],
-  },
-  {
-    category: 'Systemes embarques',
-    skills: ['Android', 'Linux', 'Windows', 'Kotlin Multiplatform', 'SQLite', 'Logiciel embarque'],
-  },
-  {
-    category: 'Donnees & Analytique',
-    skills: ['PostgreSQL', 'Apache Parquet', 'DuckDB', 'Data Mesh', 'Orchestration de workflows'],
-  },
-  {
-    category: 'Cloud & DevOps',
-    skills: ['AWS', 'Cloud hybride', 'OpenTelemetry', 'Stack LGTM', 'Tracing distribue', 'CI/CD'],
-  },
-  {
-    category: 'Architecture & Pratiques',
+    category: 'Architecture & conception',
     skills: [
-      'Domain-Driven Design',
+      'Domain-Driven Design (DDD)',
       'Clean Architecture',
-      'Conception API-First',
-      'Agile/Scrum',
-      'Developpement oriente produit',
-      'ADR',
+      'API Design & contrats de données',
+      'Architecture distribuée et microservices',
+      'Architecture Decision Records (ADR)',
+      'GraphQL Federation',
     ],
   },
   {
-    category: 'Systemes de Transport Intelligents',
+    category: 'Software engineering',
     skills: [
-      'Technologie Calypso',
-      'Standard Intercode',
-      'Mifare',
-      'Systemes billettiques',
-      'Solutions code-barres',
+      'Tests automatisés',
+      'CI/CD & Continuous Delivery',
+      'DevOps',
+      'Observabilité',
+      'Documentation vivante',
     ],
+  },
+  {
+    category: 'Plateformes & data',
+    skills: [
+      'AWS & cloud hybride',
+      'OpenTelemetry',
+      'PostgreSQL',
+      'Data Mesh & Data Lineage',
+      'Python, Parquet, DuckDB',
+    ],
+  },
+  {
+    category: 'IA & développement augmenté',
+    skills: [
+      'Développement agentique',
+      'Context Engineering',
+      'Harness Engineering',
+      'RAG',
+      "Gouvernance de l'IA générative",
+    ],
+  },
+  {
+    category: 'Langues',
+    skills: ['Français (natif)', 'Anglais (courant)'],
+  },
+  {
+    category: 'Hors travail',
+    skills: ['Formation entraîneur fédéral FFA', 'Course et trail en club, marathon en 3h00'],
   },
 ];
 

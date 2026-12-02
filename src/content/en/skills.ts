@@ -2,44 +2,55 @@ import type { SkillCategory } from '../../data/types';
 
 const skills: SkillCategory[] = [
   {
-    category: 'Languages',
-    skills: ['Rust', 'C/C++', 'Java', 'Kotlin', 'Python', 'SQL'],
-  },
-  {
-    category: 'Backend & APIs',
-    skills: ['Java Quarkus', 'GraphQL Federation', 'RESTful APIs', 'Microservices', 'AIDL'],
-  },
-  {
-    category: 'Embedded Systems',
-    skills: ['Android', 'Linux', 'Windows', 'Kotlin Multiplatform', 'SQLite', 'Embedded Software'],
-  },
-  {
-    category: 'Data & Analytics',
-    skills: ['PostgreSQL', 'Apache Parquet', 'DuckDB', 'Data Mesh', 'Workflow Orchestration'],
-  },
-  {
-    category: 'Cloud & DevOps',
-    skills: ['AWS', 'Hybrid Cloud', 'OpenTelemetry', 'LGTM Stack', 'Distributed Tracing', 'CI/CD'],
-  },
-  {
-    category: 'Architecture & Practices',
+    category: 'Architecture & design',
     skills: [
-      'Domain-Driven Design',
+      'Domain-Driven Design (DDD)',
       'Clean Architecture',
-      'API-First Design',
-      'Agile/Scrum',
-      'Product-Oriented Development',
-      'ADR',
+      'API Design & data contracts',
+      'Distributed architecture and microservices',
+      'Architecture Decision Records (ADR)',
+      'GraphQL Federation',
     ],
   },
   {
-    category: 'Intelligent Transport Systems',
+    category: 'Software engineering',
     skills: [
-      'Calypso Technology',
-      'Intercode Standard',
-      'Mifare',
-      'Ticketing Systems',
-      'Barcode Solutions',
+      'Automated testing',
+      'CI/CD & Continuous Delivery',
+      'DevOps',
+      'Observability',
+      'Living documentation',
+    ],
+  },
+  {
+    category: 'Platforms & data',
+    skills: [
+      'AWS & hybrid cloud',
+      'OpenTelemetry',
+      'PostgreSQL',
+      'Data Mesh & Data Lineage',
+      'Python, Parquet, DuckDB',
+    ],
+  },
+  {
+    category: 'AI & augmented development',
+    skills: [
+      'Agentic development',
+      'Context Engineering',
+      'Harness Engineering',
+      'RAG',
+      'Generative AI governance',
+    ],
+  },
+  {
+    category: 'Languages',
+    skills: ['French (native)', 'English (fluent)'],
+  },
+  {
+    category: 'Outside work',
+    skills: [
+      'French Athletics Federation (FFA) coach training',
+      'Club running and trail, 3:00 marathon',
     ],
   },
 ];
