@@ -31,6 +31,8 @@ npm run build
 npm run preview
 ```
 
+The phone number is left out of the public build. For a private PDF that includes it, build with `CV_SHOW_PHONE=true npm run build && npm run preview`, then print `/fr/cv` or `/en/cv`.
+
 ## Project structure
 
 ```

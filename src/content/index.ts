@@ -55,8 +55,11 @@ export async function getContent(locale: Locale): Promise<CVData> {
     import(`./${locale}/skills.ts`),
     import(`./${locale}/projects.ts`),
   ]);
+  // The phone number stays out of the public site: scrapers read the HTML, including
+  // the hidden print markup. Build with CV_SHOW_PHONE=true to get it in a private PDF.
+  const showPhone = import.meta.env.CV_SHOW_PHONE === 'true';
   return {
-    contact: contact.default,
+    contact: showPhone ? contact.default : { ...contact.default, phone: undefined },
     summary: summary.default,
     experience: experience.default,
     education: education.default,
