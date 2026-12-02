@@ -25,7 +25,7 @@ const experience: Experience[] = [
     highlights: [
       "Architecture et gouvernance : contribue à concevoir l'architecture de la plateforme puis en pilote l'évolution avec PM et directeurs de BU ; formalise les décisions structurantes en ADR ; participe aux schémas directeurs",
       'Modernisation legacy : conçoit le remplacement de connecteurs monolithiques par des contrats de données versionnés et traçables (lineage complet) pour réduire le couplage entre systèmes ; démontre la cible par POC et la porte auprès des décideurs pour validation',
-      "Asset ticketing : architecte d'un ticketing générique, réutilisable entre solutions de traitement des titres ; contrats d'API isolant les règles billettiques (Calypso / Intercode) des terminaux ; modulaire et testable (Clean Architecture)",
+      "Ticketing : architecture, conception et développement d'un composant de ticketing (lecture/écriture de titres de transports), promotion en asset produit ; contrats d'API isolant les règles billettiques (Calypso / Intercode) des terminaux ; modulaire et testable (Clean Architecture)",
       "Open Payment : conçoit l'architecture cible du contrôle par carte bancaire sans contact en contexte multi-fournisseurs : lecteur EMV embarqué, fédération des back-offices ; PCI DSS",
       'Data et fiabilité : export Data Mesh (Python, Parquet, DuckDB) ; traces, métriques et logs corrélés de bout en bout (OpenTelemetry, LGTM)',
       "RGPD : construit un catalogue de données qualifiant leur nature et leur sensibilité ; conseille le responsable de traitement en tant qu'éditeur sous-traitant",
