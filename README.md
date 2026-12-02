@@ -13,7 +13,7 @@ A static, print-ready personal CV/portfolio site built with [Astro](https://astr
 
 ## Prerequisites
 
-- Node.js **>= 22.12.0**
+- Node.js **>= 22.23.4**
 
 ## Getting started
 
@@ -92,8 +92,8 @@ Set your production URL in two places:
 
 | Tool                       | Role                    |
 | -------------------------- | ----------------------- |
-| Astro 6                    | Static site framework   |
-| Tailwind CSS 3             | Utility-first CSS       |
+| Astro 7                    | Static site framework   |
+| Tailwind CSS 4             | Utility-first CSS       |
 | @tailwindcss/typography    | Prose styling           |
 | Zod 4                      | Runtime data validation |
 | ESLint + typescript-eslint | Linting                 |
