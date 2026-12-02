@@ -4,7 +4,7 @@ const config: LocaleConfig = {
   site: {
     title: 'Axel Roche - CV Professionnel',
     description:
-      'Curriculum vitae professionnel et portfolio presentant experience, competences et projets.',
+      'Curriculum vitae professionnel et portfolio présentant expérience, compétences et projets.',
     author: 'Axel Roche',
     locale: 'fr',
   },
@@ -22,15 +22,21 @@ const config: LocaleConfig = {
     getInTouch: 'Me contacter',
     wantToLearnMore: 'En savoir plus ?',
     wantToLearnMoreDescription:
-      "Consultez mon curriculum vitae complet avec l'experience detaillee, la formation, les competences et tous les projets.",
-    professionalSummary: 'Resume professionnel',
-    downloadPdf: 'Telecharger le PDF',
-    downloadPdfDescription: 'Telecharger ce CV en PDF pour une consultation hors-ligne',
-    pageNotFound: 'Page non trouvee',
-    pageNotFoundDescription: "La page que vous recherchez n'existe pas ou a ete deplacee.",
-    goHome: "Retour a l'accueil",
-    allRightsReserved: 'Tous droits reserves.',
+      "Consultez mon curriculum vitae complet avec l'expérience détaillée, la formation, les compétences et tous les projets.",
+    professionalSummary: 'Résumé professionnel',
+    downloadPdf: 'Télécharger le PDF',
+    downloadPdfDescription: 'Télécharger ce CV en PDF pour une consultation hors ligne',
+    pageNotFound: 'Page non trouvée',
+    pageNotFoundDescription: "La page que vous recherchez n'existe pas ou a été déplacée.",
+    goHome: "Retour à l'accueil",
+    allRightsReserved: 'Tous droits réservés.',
     cvTitle: 'Curriculum Vitae',
+    aboutMe: 'À propos',
+    experience: 'Expériences professionnelles',
+    education: 'Formation',
+    skills: 'Compétences',
+    featuredProjects: 'Projets',
+    present: "aujourd'hui",
   },
 };
 

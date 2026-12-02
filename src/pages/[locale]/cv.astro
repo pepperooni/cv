@@ -129,8 +129,8 @@ const [cvData, localeConfig] = await Promise.all([getContent(typedLocale), getCo
     </div>
   </section>
 
-  <ExperienceSection experiences={cvData.experience} />
-  <EducationSection education={cvData.education} />
-  <SkillsSection skills={cvData.skills} />
-  <ProjectsSection projects={cvData.projects} />
+  <ExperienceSection experiences={cvData.experience} localeConfig={localeConfig} />
+  <EducationSection education={cvData.education} localeConfig={localeConfig} />
+  <SkillsSection skills={cvData.skills} title={localeConfig.ui.skills} />
+  <ProjectsSection projects={cvData.projects} title={localeConfig.ui.featuredProjects} />
 </CVLayout>

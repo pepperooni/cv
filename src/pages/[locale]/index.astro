@@ -27,9 +27,9 @@ const highlightedProjects = cvData.projects.slice(0, 3);
 
 <BaseLayout locale={typedLocale} localeConfig={localeConfig} cvData={cvData}>
   <Hero contact={cvData.contact} locale={typedLocale} localeConfig={localeConfig} />
-  <About summary={cvData.summary} />
-  <ExperienceSection experiences={highlightedExperiences} />
-  <ProjectsSection projects={highlightedProjects} />
+  <About summary={cvData.summary} title={localeConfig.ui.aboutMe} />
+  <ExperienceSection experiences={highlightedExperiences} localeConfig={localeConfig} />
+  <ProjectsSection projects={highlightedProjects} title={localeConfig.ui.featuredProjects} />
 
   <!-- Call to Action -->
   <section class="bg-primary-600 text-white py-16">

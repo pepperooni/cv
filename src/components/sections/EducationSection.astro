@@ -2,26 +2,25 @@
 import Section from '../ui/Section.astro';
 import TimelineItem from '../ui/TimelineItem.astro';
 import type { Education } from '../../data/types';
+import type { LocaleConfig } from '../../content/index';
+import { formatDateRange } from '../../utils/date';
 
 interface Props {
   education: Education[];
+  localeConfig: LocaleConfig;
 }
 
-const { education } = Astro.props;
-
-function formatDate(date: Date | null): string {
-  if (!date) return 'Present';
-  return date.toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
-}
+const { education, localeConfig } = Astro.props;
+const { ui } = localeConfig;
 
 function getDateRange(startDate: Date, endDate: Date | null): string {
-  return `${formatDate(startDate)} - ${formatDate(endDate)}`;
+  return formatDateRange(startDate, endDate, localeConfig.site.locale, ui.present);
 }
 ---
 
 <Section id="education">
   <div class="max-w-6xl mx-auto">
-    <h2 class="text-3xl md:text-4xl font-bold text-secondary-900 mb-12">Education</h2>
+    <h2 class="text-3xl md:text-4xl font-bold text-secondary-900 mb-12">{ui.education}</h2>
     <div class="space-y-8">
       {
         education.map((edu, index) => (

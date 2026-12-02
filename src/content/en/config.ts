@@ -31,6 +31,12 @@ const config: LocaleConfig = {
     goHome: 'Go Home',
     allRightsReserved: 'All rights reserved.',
     cvTitle: 'Curriculum Vitae',
+    aboutMe: 'About Me',
+    experience: 'Experience',
+    education: 'Education',
+    skills: 'Skills',
+    featuredProjects: 'Featured Projects',
+    present: 'Present',
   },
 };
 

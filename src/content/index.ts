@@ -37,6 +37,12 @@ export interface LocaleConfig {
     goHome: string;
     allRightsReserved: string;
     cvTitle: string;
+    aboutMe: string;
+    experience: string;
+    education: string;
+    skills: string;
+    featuredProjects: string;
+    present: string;
   };
 }
 
