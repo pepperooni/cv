@@ -7,17 +7,17 @@ export default {
     extend: {
       colors: {
         primary: {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6',
-          600: '#2563eb',
-          700: '#1d4ed8',
-          800: '#1e40af',
-          900: '#1e3a8a',
-          950: '#172554',
+          50: '#f0f4fb',
+          100: '#dde6f5',
+          200: '#bcceed',
+          300: '#8aaede',
+          400: '#5588cc',
+          500: '#3568b8',
+          600: '#1a4db5', // main — deep navy, professional & readable
+          700: '#153d8f',
+          800: '#112e6a',
+          900: '#0e2353',
+          950: '#08142e',
         },
         secondary: {
           50: '#f8fafc',
