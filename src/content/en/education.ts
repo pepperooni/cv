@@ -13,7 +13,7 @@ const education: Education[] = [
   {
     degree: 'Specialised Master in Smart Mobility (RNCP 37264, CGE accredited)',
     institution: 'Télécom Paris / École des Ponts',
-    startDate: new Date('2023-01-01'),
+    startDate: new Date('2023-09-01'),
     endDate: new Date('2024-12-31'),
     description:
       'Mobility information systems architecture, data and ML, cybersecurity, MaaS and open ticketing; professional thesis.',

@@ -13,7 +13,7 @@ const education: Education[] = [
   {
     degree: 'Mastère Spécialisé Smart Mobility (RNCP 37264, accrédité CGE)',
     institution: 'Télécom Paris / École des Ponts',
-    startDate: new Date('2023-01-01'),
+    startDate: new Date('2023-09-01'),
     endDate: new Date('2024-12-31'),
     description:
       'Architecture des SI de mobilité, data et ML, cybersécurité, MaaS et billettique ouverte ; thèse professionnelle.',
