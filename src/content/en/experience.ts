@@ -25,7 +25,7 @@ const experience: Experience[] = [
     highlights: [
       'Architecture and governance: helped design the platform architecture, then steer its evolution with PMs and business unit directors; formalise structuring decisions as ADRs; contribute to master plans',
       'Legacy modernisation: design the replacement of monolithic connectors with versioned, traceable data contracts (full lineage) to reduce coupling between systems; demonstrate the target with a POC and champion it with decision-makers for approval',
-      'Ticketing asset: architect of a generic ticketing engine, reusable across ticket-processing solutions; API contracts isolating ticketing rules (Calypso / Intercode) from terminal specifics; modular and testable (Clean Architecture)',
+      'Ticketing: architecture, design and development of a ticketing component (reading/writing transit tickets), promoted to a product asset; API contracts isolating ticketing rules (Calypso / Intercode) from terminal specifics; modular and testable (Clean Architecture)',
       'Open Payment: design the target architecture for contactless bank card inspection in a multi-provider context: embedded EMV reader, federation of provider back-offices; PCI DSS',
       'Data and reliability: Data Mesh export (Python, Parquet, DuckDB); end-to-end correlated traces, metrics and logs (OpenTelemetry, LGTM)',
       'GDPR: build a data catalogue qualifying data nature and sensitivity; advise the data controller as software vendor and processor',
