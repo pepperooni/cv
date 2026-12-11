@@ -54,70 +54,64 @@ const contactLine = [
 
   <section>
     <h2>{ui.experience}</h2>
-    {
-      experience.map((exp) => (
-        <div class="pcv-entry">
-          <p class="pcv-entry-head">
-            <span>
-              {[
-                <strong>{exp.title}</strong>,
-                `, ${[exp.company, exp.location].filter(Boolean).join(', ')}`,
-              ]}
-            </span>
-            <span class="pcv-date">{range(exp.startDate, exp.endDate)}</span>
-          </p>
-          <p class="pcv-desc">{exp.description}</p>
-          {exp.highlights.length > 0 && (
-            <ul>
-              {exp.highlights.map((h) => {
-                const { label, text } = splitLabel(h);
-                return <li>{[label && <strong>{`${label}${sep}`}</strong>, text]}</li>;
-              })}
-            </ul>
-          )}
-        </div>
-      ))
-    }
+    {experience.map((exp) => (
+      <div class="pcv-entry">
+        <p class="pcv-entry-head">
+          <span>
+            {[
+              <strong>{exp.title}</strong>,
+              `, ${[exp.company, exp.location].filter(Boolean).join(', ')}`,
+            ]}
+          </span>
+          <span class="pcv-date">{range(exp.startDate, exp.endDate)}</span>
+        </p>
+        <p class="pcv-desc">{exp.description}</p>
+        {exp.highlights.length > 0 && (
+          <ul>
+            {exp.highlights.map((h) => {
+              const { label, text } = splitLabel(h);
+              return <li>{[label && <strong>{`${label}${sep}`}</strong>, text]}</li>;
+            })}
+          </ul>
+        )}
+      </div>
+    ))}
   </section>
 
   <section>
     <h2>{ui.education}</h2>
-    {
-      education.map((edu) => (
-        <div class="pcv-entry">
-          <p class="pcv-entry-head">
-            <span>{[<strong>{edu.institution}</strong>, `${sep}${edu.degree}`]}</span>
-            <span class="pcv-date">{range(edu.startDate, edu.endDate)}</span>
-          </p>
-          {edu.description && <p class="pcv-desc">{edu.description}</p>}
-        </div>
-      ))
-    }
+    {education.map((edu) => (
+      <div class="pcv-entry">
+        <p class="pcv-entry-head">
+          <span>{[<strong>{edu.institution}</strong>, `${sep}${edu.degree}`]}</span>
+          <span class="pcv-date">{range(edu.startDate, edu.endDate)}</span>
+        </p>
+        {edu.description && <p class="pcv-desc">{edu.description}</p>}
+      </div>
+    ))}
   </section>
 
   <section>
     <h2>{ui.skills}</h2>
-    {
-      skills.map((cat) => (
-        <p class="pcv-skill">
-          {[<strong>{`${cat.category}${sep}`}</strong>, cat.skills.join(', ')]}
-        </p>
-      ))
-    }
+    {skills.map((cat) => (
+      <p class="pcv-skill">{[<strong>{`${cat.category}${sep}`}</strong>, cat.skills.join(', ')]}</p>
+    ))}
   </section>
 
-  {
-    projects.length > 0 && (
-      <section>
-        <h2>{ui.featuredProjects}</h2>
-        {projects.map((p) => (
-          <p class="pcv-skill">
-            {[<strong>{p.name}</strong>, ` (${p.technologies.join(', ')})${sep}${p.description}`]}
-          </p>
-        ))}
-      </section>
-    )
-  }
+  {projects.length > 0 && (
+    <section>
+      <h2>{ui.featuredProjects}</h2>
+      {projects.map((p) => (
+        <p class="pcv-skill">
+          {[
+            <strong>{p.name}</strong>,
+            ` (${p.technologies.join(', ')})${sep}${p.description}`,
+            p.url ? ` ${new URL(p.url).hostname}` : '',
+          ]}
+        </p>
+      ))}
+    </section>
+  )}
 </article>
 
 <style>
