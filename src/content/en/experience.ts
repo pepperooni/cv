@@ -62,10 +62,14 @@ const experience: Experience[] = [
     location: 'Paris region',
     startDate: new Date('2018-10-01'),
     endDate: new Date('2020-05-31'),
-    description:
-      'Middleware and UI integration for the SFR set-top box (10M+ subscribers); Netflix, YouTube and Alexa integration; Scrum.',
-    technologies: ['Scrum'],
-    highlights: [],
+    description: 'Next-generation TV set-top box (STB 8) for SFR.',
+    technologies: ['C++', 'JavaScript', 'Embedded Linux', 'Scrum'],
+    highlights: [
+      'Embedded middleware: development of the C++ middleware on embedded Linux; implementation of the JavaScript / C++ wrapping layer exposing the middleware APIs to the UI',
+      'Hardware integration: hardware drivers for video decoding, audio and peripherals',
+      'Third-party apps: integration of Netflix, YouTube and Amazon Alexa (voice control built into the set-top box)',
+      'Quality: on-target debugging, performance and memory analysis, integration tests',
+    ],
   },
   {
     title: 'SoC Validation Engineer, Apprentice',

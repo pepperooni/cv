@@ -62,10 +62,14 @@ const experience: Experience[] = [
     location: 'Région parisienne',
     startDate: new Date('2018-10-01'),
     endDate: new Date('2020-05-31'),
-    description:
-      'Middleware et interfaçage UI de la box SFR (10 M+ abonnés) ; intégration Netflix, YouTube, Alexa ; Scrum.',
-    technologies: ['Scrum'],
-    highlights: [],
+    description: 'Décodeur TV nouvelle génération (STB 8) de SFR.',
+    technologies: ['C++', 'JavaScript', 'Linux embarqué', 'Scrum'],
+    highlights: [
+      "Middleware embarqué : développement du middleware C++ sous Linux embarqué ; implémentation de la couche de wrapping JavaScript / C++ exposant à l'UI les API du middleware",
+      "Intégration matérielle : drivers hardware pour le décodage vidéo, l'audio et les périphériques",
+      'Applications tierces : intégration de Netflix, YouTube et Amazon Alexa (commande vocale intégrée au décodeur)',
+      "Qualité : debug sur cible, analyse de performances et de mémoire, tests d'intégration",
+    ],
   },
   {
     title: 'Ingénieur validation SoC, apprenti',
