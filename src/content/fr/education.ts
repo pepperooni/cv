@@ -3,7 +3,7 @@ import type { Education } from '../../data/types';
 const education: Education[] = [
   {
     degree:
-      'Executive Certificate Architecte IT / OT (RNCP 42164 « Architecte des SI », bloc n° 3), en cours',
+      'Executive Certificate Architecte IT / OT (RNCP 42164 « Architecte des SI », bloc n° 3), obtenu',
     institution: 'CentraleSupélec Exed',
     startDate: new Date('2026-09-01'),
     endDate: new Date('2026-12-31'),
